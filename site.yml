@@ -1,0 +1,7 @@
+---
+- name: Update web servers
+  hosts: localhost
+
+  roles:
+    - web
+    - geerlingguy.java
